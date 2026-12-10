@@ -1,6 +1,6 @@
 # Hi, I'm Akhillesh Gammbhir 👋
 
-### Aspiring Data Scientist | Data Analysis & Machine Learning
+### Data Scientist | Data Analysis & Machine Learning
 
 I'm building my career in Data Analytics and Data Science, focusing on using data to understand business problems, identify patterns and support better decision-making.
 

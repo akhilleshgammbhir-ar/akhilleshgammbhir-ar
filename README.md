@@ -2,7 +2,7 @@
 
 ### Data Scientist | Data Analysis & Machine Learning
 
-I'm building my career in Data Analytics and Data Science, focusing on using data to understand business problems, identify patterns and support better decision-making.
+With a strong foundation in Data Analytics and Data Science, focusing on using data to understand business problems, identify patterns and support better decision-making.
 
 I have a background in digital marketing and practical experience working on data-focused projects. I enjoy exploring datasets, analysing business performance, building dashboards and applying machine learning techniques.
 
